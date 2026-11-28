@@ -28,6 +28,7 @@ prev    = "<C-k>",   -- prev suggestion
 dismiss = "<C-e>",   -- dismiss
 
 md-render.nvim keymaps:
+:MdRender [float|tab|pager|toggle|split]	render current markdown buffer
 <leader>mp		toggle markdown preview (floating window)
 <leader>mt		toggle markdown preview in tab
 in a preview:
